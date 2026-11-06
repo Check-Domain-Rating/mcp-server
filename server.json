@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Check-Domain-Rating/checkdomainrating",
+  "title": "CheckDomainRating.com",
+  "description": "Look up the 0 to 100 rating of up to 100 domains in one call, refreshed monthly.",
+  "version": "1.0.0",
+  "websiteUrl": "https://checkdomainrating.com/en/domain-rating-mcp-server",
+  "repository": {
+    "url": "https://github.com/Check-Domain-Rating/mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://checkdomainrating.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://checkdomainrating.com/mcp"
+    }
+  ]
+}
