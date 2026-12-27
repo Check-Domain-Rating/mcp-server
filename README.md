@@ -1,5 +1,7 @@
 # CheckDomainRating.com MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-check-domain-rating-mcp-server-12dbf882/badge.svg)](https://www.tensorblock.co/mcp/servers/github-check-domain-rating-mcp-server-12dbf882)
+
 Checking how strong a website is, one site at a time, is slow. Connect your AI assistant to CheckDomainRating.com and ask for the rating of any domain in plain words. Up to 100 domains are looked up in one go, without leaving the conversation.
 
 The rating is an independent 0 to 100 logarithmic rating based on the number and authority of unique linking domains, computed from our own web-scale link index, refreshed monthly.
